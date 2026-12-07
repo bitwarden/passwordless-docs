@@ -19,6 +19,44 @@ export default {
     [
       'script',
       { 'src': 'https://plausible.io/js/script.js', 'data-domain': 'docs.passwordless.dev' }
+    ],
+    [
+      'style',
+      {},
+      `#eol-banner {
+        position: fixed; top: 0; left: 0; right: 0; z-index: 30;
+        padding: 0.75rem 1rem; text-align: center; font-size: 0.95rem;
+        background: #b42318; color: #ffffff; border-bottom: 1px solid #912018;
+      }
+      #eol-banner a { color: inherit; font-weight: 600; text-decoration: underline; }
+      body { padding-top: var(--eol-h, 0px); }
+      .vp-navbar, .navbar { top: var(--eol-h, 0px); }
+      .vp-sidebar, .sidebar { top: calc(var(--navbar-height) + var(--eol-h, 0px)); }`
+    ],
+    [
+      'script',
+      {},
+      `(function () {
+        function setHeight() {
+          var b = document.getElementById('eol-banner');
+          if (b) document.documentElement.style.setProperty('--eol-h', b.offsetHeight + 'px');
+        }
+        function addBanner() {
+          if (document.getElementById('eol-banner')) return;
+          var b = document.createElement('div');
+          b.id = 'eol-banner';
+          b.setAttribute('role', 'note');
+          b.innerHTML = '<b>End-of-life notice:</b> Passwordless.dev is no longer supported by Bitwarden and is not receiving security updates. The <a href="https://github.com/bitwarden/passwordless-server">code repository</a> is still available for reference. Bitwarden recommends ceasing use of any Passwordless.dev components.';
+          document.body.prepend(b);
+          setHeight();
+          window.addEventListener('resize', setHeight);
+        }
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', addBanner);
+        } else {
+          addBanner();
+        }
+      })();`
     ]
   ],
 
@@ -40,14 +78,6 @@ export default {
       {
         text: 'Documentation',
         link: '/guide/'
-      },
-      {
-        text: 'Sign Up',
-        link: 'https://admin.passwordless.dev/signup'
-      },
-      {
-        text: 'Login',
-        link: 'https://admin.passwordless.dev/account/login'
       }
     ],
     repo: '',

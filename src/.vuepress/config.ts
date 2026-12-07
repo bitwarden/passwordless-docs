@@ -46,7 +46,7 @@ export default {
           var b = document.createElement('div');
           b.id = 'eol-banner';
           b.setAttribute('role', 'note');
-          b.innerHTML = '<b>End-of-life notice:</b> Passwordless.dev is no longer supported by Bitwarden and is not receiving security updates. The <a href="https://github.com/bitwarden/passwordless-server">code repository</a> is still available for reference. Bitwarden recommends ceasing use of any Passwordless.dev components.';
+          b.innerHTML = '<b>End-of-life notice:</b> Passwordless.dev is no longer supported by Bitwarden and is not receiving security updates. Bitwarden recommends against using these components and makes no claim to their security or function.';
           document.body.prepend(b);
           setHeight();
           window.addEventListener('resize', setHeight);

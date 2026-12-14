@@ -29,9 +29,13 @@ export default {
         background: #b42318; color: #ffffff; border-bottom: 1px solid #912018;
       }
       #eol-banner a { color: inherit; font-weight: 600; text-decoration: underline; }
-      body { padding-top: var(--eol-h, 0px); }
+      html body { padding-top: var(--eol-h, 0px); }
       .vp-theme-container .vp-navbar { top: var(--eol-h, 0px); }
-      .vp-theme-container .vp-sidebar { top: calc(var(--navbar-height) + var(--eol-h, 0px)); }`
+      .vp-theme-container .vp-sidebar { top: calc(var(--navbar-height) + var(--eol-h, 0px)); }
+      html body .vp-theme-container .vp-page :is(h1, h2, h3, h4, h5, h6) {
+        margin-top: calc(0.5rem - var(--navbar-height) - var(--eol-h, 0px));
+        padding-top: calc(1rem + var(--navbar-height) + var(--eol-h, 0px));
+      }`
     ],
     [
       'script',

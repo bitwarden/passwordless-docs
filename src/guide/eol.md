@@ -4,7 +4,7 @@ On **January 28, 2027**, Bitwarden will end support for Passwordless.dev. The ho
 
 ## When will the service and API stop working?
 
-The hosted service, API, and admin console will be concurrently disabled on **January 28, 2027**. Extensions will not be possible, so Bitwarden recommends migrating as soon as you receieve notice of EOL.
+The hosted service, API, and admin console will be concurrently disabled on **January 28, 2027**. Extensions will not be possible, so Bitwarden recommends migrating as soon as you receive notice of EOL.
 
 ::: warning
 On January 28, 2027, users will lose the ability to authenticate with any login flow that depends on Passwordless.dev.
@@ -20,7 +20,7 @@ On January 28, 2027, any unexported data will be lost. Data will be deleted star
 
 ## Is there a recommended migration path?
 
-Bitwarden recommends [Corbado](https://corbado.com) as a hosted alternative. [Contact Bitwarden support](https://bitwarden.com/contact/) for migration guidance.
+Bitwarden recommends moving to an active hosted solution, such as [Corbado](https://corbado.com) or another provider. [Contact Bitwarden support](https://bitwarden.com/contact/) for migration guidance.
 
 ## What will happen to code, images, and packages?
 

@@ -8,8 +8,10 @@
     "email": "anders@passwordless.dev"
   },
   "repository": "https://github.com/passwordless/docs",
+  "packageManager": "pnpm@12.21.0",
   "engines": {
-    "node": ">=20.10.0"
+    "node": ">=20.10.0",
+    "pnpm": ">=12.21.0"
   },
   "scarfSettings": {
     "enabled": false
@@ -35,6 +37,7 @@
     "prettier": "3.2.4",
     "prettier-plugin-organize-imports": "4.0.0",
     "sass-embedded": "^1.93.2",
+    "vue": "3.5.22",
     "vuepress": "2.0.0-rc.26"
   }
 }

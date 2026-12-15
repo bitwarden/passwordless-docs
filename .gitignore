@@ -15,3 +15,6 @@ basement_dist
 
 src/.vuepress/.cache
 src/.vuepress/.temp
+
+.pnpm-store
+pnpm-debug.log*

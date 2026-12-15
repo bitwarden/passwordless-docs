@@ -1,7 +1,7 @@
 # Bitwarden Passwordless.dev Documentation
 
 > [!WARNING]
-> 
+>
 > **End-of-life notice:** The code in this repository is no longer supported by Bitwarden and is not receiving security updates. This repository is available for reference, but Bitwarden recommends against using these components and makes no claim for their security or function.
 
 Bitwarden Passwordless.dev is a software toolkit that helps developers build FIDO2 WebAuthn passkeys features for seamless authentication flows. This repository contains Passwordless.dev documentation, hosted at [docs.passwordless.dev](https://docs.passwordless.dev). The site uses Markdown and [VuePress](https://vuepress.vuejs.org/guide).

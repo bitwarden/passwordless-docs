@@ -19,6 +19,48 @@ export default {
     [
       'script',
       { 'src': 'https://plausible.io/js/script.js', 'data-domain': 'docs.passwordless.dev' }
+    ],
+    [
+      'style',
+      {},
+      `#eol-banner {
+        position: fixed; top: 0; left: 0; right: 0; z-index: 30;
+        padding: 0.75rem 1rem; text-align: center; font-size: 0.95rem;
+        background: #b42318; color: #ffffff; border-bottom: 1px solid #912018;
+      }
+      #eol-banner a { color: inherit; font-weight: 600; text-decoration: underline; }
+      html body { padding-top: var(--eol-h, 0px); }
+      .vp-theme-container .vp-navbar { top: var(--eol-h, 0px); }
+      .vp-theme-container .vp-sidebar { top: calc(var(--navbar-height) + var(--eol-h, 0px)); }
+      html body .vp-theme-container .vp-page :is(h1, h2, h3, h4, h5, h6) {
+        margin-top: calc(0.5rem - var(--navbar-height) - var(--eol-h, 0px));
+        padding-top: calc(1rem + var(--navbar-height) + var(--eol-h, 0px));
+      }`
+    ],
+    [
+      'script',
+      {},
+      `(function () {
+        function setHeight() {
+          var b = document.getElementById('eol-banner');
+          if (b) document.documentElement.style.setProperty('--eol-h', b.offsetHeight + 'px');
+        }
+        function addBanner() {
+          if (document.getElementById('eol-banner')) return;
+          var b = document.createElement('div');
+          b.id = 'eol-banner';
+          b.setAttribute('role', 'note');
+          b.innerHTML = '<b>End-of-life notice:</b> On January 28, 2027, Bitwarden will end support for Passwordless.dev. The hosted service and API will be disabled and repositories will stop receiving security updates. <a href="/guide/eol.html">Learn more.</a>';
+          document.body.prepend(b);
+          setHeight();
+          window.addEventListener('resize', setHeight);
+        }
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', addBanner);
+        } else {
+          addBanner();
+        }
+      })();`
     ]
   ],
 
@@ -34,24 +76,16 @@ export default {
     lastUpdated: true,
     navbar: [
       {
-        text: 'Home',
-        link: 'https://www.passwordless.dev/'
-      },
-      {
-        text: 'Documentation',
-        link: '/guide/'
-      },
-      {
-        text: 'Sign Up',
-        link: 'https://admin.passwordless.dev/signup'
-      },
-      {
         text: 'Login',
-        link: 'https://admin.passwordless.dev/account/login'
+        link: 'https://admin.passwordless.dev/'
       }
     ],
     repo: '',
     sidebar: [
+      {
+        text: 'EOL Notice',
+        link: '/guide/eol'
+      },
       {
         text: 'Home',
         link: '/guide/',

@@ -6,6 +6,8 @@ Using Passwordless.dev means there's no need to read extensive W3C specification
 
 ## Build and run
 
+Use the Node.js version in `.nvmrc` (20.20.2 or later). Older Node.js releases bundle a Corepack version that can't run pnpm 12.
+
 After you've cloned the repository, run the following commands:
 
 - `corepack enable` to use the pnpm version pinned in `package.json`

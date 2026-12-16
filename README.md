@@ -8,7 +8,7 @@ Using Passwordless.dev means there's no need to read extensive W3C specification
 
 After you've cloned the repository, run the following commands:
 
-- `corepack enable` to use the pnpm version pinned in `package.json` (skip if pnpm is already installed)
+- `corepack enable` to use the pnpm version pinned in `package.json`
 - `pnpm install` to install VuePress & dependencies
 - `pnpm run dev` to build and run the site on `http://localhost:8080`
 

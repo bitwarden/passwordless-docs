@@ -1,4 +1,7 @@
+# Deny install scripts by default. These packages ship prebuilt binaries as
+# optional dependencies, so install, lint and build all pass without running
+# their scripts; they are listed only so pnpm doesn't fail on unreviewed builds.
 allowBuilds:
-  '@parcel/watcher': true
+  '@parcel/watcher': false
   '@scarf/scarf': false
-  esbuild: true
+  esbuild: false
